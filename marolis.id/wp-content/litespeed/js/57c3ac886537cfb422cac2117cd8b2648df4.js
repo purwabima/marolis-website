@@ -1,0 +1,2 @@
+document.addEventListener("DOMContentLoaded",function(){window.addEventListener('load',function(){UAGBButtonChild.init('.uagb-block-b983e8c5')});window.addEventListener('load',function(){UAGBButtonChild.init('.uagb-block-bea4dd7c')})})
+;
